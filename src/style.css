@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  align-content: center;
+  justify-items: center;
+  padding: 32px 20px 20px;
+}
+
+.card {
+  width: min(100%, 520px);
+  padding: 56px 48px 44px;
+  border: 1px solid #e8ebf2;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgb(26 39 68 / 8%);
+  text-align: center;
+}
+
+.brand-mark {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 32px;
+  place-items: center;
+  border-radius: 16px;
+  background: #6658e8;
+  color: white;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #7165dd;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(36px, 8vw, 48px);
+  letter-spacing: -0.06em;
+}
+
+.intro {
+  max-width: 360px;
+  margin: 16px auto 28px;
+  color: #687187;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.counter {
+  padding: 13px 22px;
+  border: 0;
+  border-radius: 12px;
+  background: #6658e8;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition:
+    background 150ms ease,
+    transform 150ms ease;
+}
+
+.counter:hover {
+  transform: translateY(-1px);
+  background: #5547d3;
+}
+
+.counter:focus-visible {
+  outline: 3px solid #bcb5ff;
+  outline-offset: 3px;
+}
+
+.hint {
+  margin: 16px 0 0;
+  color: #9098a9;
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 24px;
+  color: #9098a9;
+  font-size: 12px;
+}
+
+@media (max-width: 520px) {
+  .card {
+    padding: 44px 24px 36px;
+  }
+}
